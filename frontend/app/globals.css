@@ -1,0 +1,294 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #080e1c;
+  --card: #111b2e;
+  --border: #25334a;
+  --primary: #38bdf8;
+  --muted: #94a3b8;
+}
+
+/* Global Styling */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: #f1f5f9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Main Container */
+
+.container {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+
+/* Navigation Bar */
+
+.navbar {
+  border-bottom: 1px solid var(--border);
+  background: #0b1324;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary);
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* Hero Section */
+
+.hero {
+  text-align: center;
+  padding: 100px 16px 80px;
+  background: radial-gradient(
+    ellipse at top,
+    #123051,
+    transparent 65%
+  );
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6vw, 74px);
+  line-height: 1.1;
+  font-weight: 800;
+  margin: 24px 0;
+}
+
+.accent {
+  color: var(--primary);
+}
+
+.hero p,
+.subtitle {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 16px auto;
+}
+
+.tag {
+  display: inline-block;
+  color: #67e8f9;
+  background: #132b43;
+  border: 1px solid #164e63;
+  border-radius: 30px;
+  padding: 9px 18px;
+  font-size: 13px;
+}
+
+/* Buttons */
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: #0284c7;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 9px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #0369a1;
+}
+
+.btn-secondary {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+/* Page Sections */
+
+.section {
+  padding: 55px 0;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-title {
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Cards */
+
+.grid-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.panel {
+  padding: 26px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.panel h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 15px 0 10px;
+}
+
+.panel p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* Video Upload */
+
+.upload-box {
+  border: 2px dashed #38bdf8;
+  border-radius: 14px;
+  background: #101e33;
+  padding: 45px 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.upload-box:hover {
+  background: #132b43;
+}
+
+.video-preview {
+  width: 100%;
+  max-height: 400px;
+  background: black;
+  border-radius: 10px;
+}
+
+.detect-container {
+  width: min(850px, 92%);
+  margin: auto;
+  padding: 55px 0;
+}
+
+/* Status Messages */
+
+.status {
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  background: #132b43;
+  color: #bae6fd;
+}
+
+.error {
+  background: #450a0a;
+  color: #fecaca;
+}
+
+/* Result Dashboard */
+
+.result-value {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.result-center {
+  text-align: center;
+}
+
+.bar-track {
+  height: 9px;
+  background: #26354c;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  background: #38bdf8;
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* Footer */
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 15px;
+  text-align: center;
+  color: var(--muted);
+  background: #0b1324;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+  .grid-three {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-inner {
+    justify-content: center;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 65px 15px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}

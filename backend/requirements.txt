@@ -1,0 +1,29 @@
+
+# ==========================================
+# DeepGuard AI - Backend Requirements
+# ==========================================
+
+# Backend Framework
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+
+# Computer Vision
+opencv-python==4.10.0.84
+
+# Numerical Computing
+numpy==2.3.1
+
+# Image Processing
+Pillow==11.3.0
+
+# ==========================================
+# Machine Learning Environment
+# ==========================================
+# Python: 3.13.1
+# PyTorch: 2.11.0+cu128
+# Torchvision: 0.26.0+cu128
+# CUDA: 12.8
+# GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+# GPU Memory: 4 GB
+# ==========================================

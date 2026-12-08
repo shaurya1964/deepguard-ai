@@ -1,0 +1,164 @@
+
+# ==========================================
+# DeepGuard AI - Project Git Ignore
+# ==========================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python distribution files
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.jupyter/
+
+# Next.js and Node.js
+node_modules/
+.next/
+out/
+.turbo/
+.vercel/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+service-account*.json
+
+# Machine learning models
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.weights
+
+# Model checkpoints
+/models/checkpoints/
+checkpoint-*/
+lightning_logs/
+wandb/
+runs/
+
+# Raw and processed datasets
+/dataset/
+/datasets/
+/data/
+/processed_dataset/
+FaceForensics++_C23/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.mpeg
+
+# Large numerical arrays
+*.npy
+*.npz
+*.hdf5
+*.parquet
+
+# Machine-specific dataset manifests
+/ml/*manifest*.csv
+/ml/dataset_split.csv
+/ml/excluded_dataset_videos.csv
+/ml/pilot_dataset/
+/results/training/pilot_validation_predictions.csv
+
+# User-uploaded videos
+/uploads/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.zip
+*.rar
+*.7z
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# ==========================================
+# Dataset Privacy and Research Artifacts
+# ==========================================
+
+# Extracted video frames
+/results/video_processing_test/
+
+# Dataset-derived sample images
+/results/dataset_analysis/dataset_sample_images.png
+/results/dataset_analysis/duplicate_video_comparison.png
+/results/dataset_analysis/source_mapping_verification.png
+/results/training/pilot_training_samples.png
+/results/training/training_batch_visualization.png
+
+# Detailed dataset mappings
+/results/dataset_analysis/duplicate_video_source_mapping.csv
+/results/dataset_analysis/mapping_content_verification.csv
+/results/dataset_analysis/recovered_video_mapping.csv
+/results/dataset_analysis/source_level_leakage.csv
+/results/dataset_analysis/source_video_mapping.csv
+/results/dataset_analysis/unmapped_source_videos.csv
+
+# Preserve original notebooks locally
+/notebooks/*.ipynb
+
+# Local experiment state and path-containing reports
+/ml/dataloader_configuration.json
+/ml/model_configuration.json
+/ml/pilot_training_state.json
+/models/model_metadata.json
+/results/training/pilot_training_summary.json
+/results/backend_testing/
+
+# External dataset split files pending review
+/ml/official_ffpp_splits/
+
+
+# Local training configuration
+/ml/training_config.json
